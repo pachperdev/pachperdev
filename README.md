@@ -1,45 +1,35 @@
-# ¡Hola! Soy pachperdev 👋
+## Hi, I'm Mauricio 👋
 
-![Banner](./banner-pachperdev.png)
+Mobile Tech Lead building fintech apps from Colombia for Latin America.
 
-## Sobre Mí
+I lead mobile at [Creditop](https://creditop.com), a credit platform
+working toward a world without financial barriers across the region. Before
+that, I was part of the Capgemini team on Bancolombia's Bre-B payment-keys
+pilot — helping ship a national instant-payments experience alongside a great
+group of engineers. These days I work AI-First: I direct AI tooling to move
+faster while keeping the senior judgment, architecture, and quality bar that
+production mobile demands.
 
-Soy un apasionado Desarrollador Flutter con experiencia en liderazgo y trabajo en equipo. Soy Ingeniero Electrónico y tengo habilidades en diseño y desarrollo de aplicaciones multiplataforma usando Dart y Flutter. He trabajado en equipos de alto rendimiento y liderado proyectos exitosos en empresas multinacionales de software.
+### What I work with
 
-## Habilidades Técnicas
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![Clean Architecture](https://img.shields.io/badge/Clean%20Architecture-2E7D32?style=flat)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-4A5568?style=flat&logo=githubactions&logoColor=white)
 
-- **Lenguajes:**
-  
-  ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-  ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  ![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
-  ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-  ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-  
-- **Herramientas:**
-  
-  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-  ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-  ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-  ![Terminal](https://img.shields.io/badge/Terminal-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-  ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
-  ![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
-  ![Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
+### Featured
 
-- **Idiomas:**
-  - ![Español](https://img.shields.io/badge/Español-Nativo-yellow)
-  - ![Inglés](https://img.shields.io/badge/Inglés-B2-blue)
+- **[Portfolio — live](https://pachperdev.pages.dev)** — a portfolio where the
+  portfolio *is* the demo: a real Flutter app running inside an iPhone frame,
+  live in the browser.
+- **[pachperdev/portfolio](https://github.com/pachperdev/portfolio)** — the
+  source: a hybrid Astro + Flutter architecture (a static site embedding a real
+  Flutter app whose codebase also compiles to Android/iOS), with the design
+  system and supply-chain policy documented.
 
-## Contacto
+### Reach me
 
-- ![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white): [Mauricio Pacheco](https://www.linkedin.com/in/pachperdev)
-- ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white): [pachperdev](https://github.com/pachperdev)
-- ![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white): [@mauricio_pachper_](https://www.instagram.com/mauricio_pachper_)
-- ![Correo](https://img.shields.io/badge/Correo-D14836?style=for-the-badge&logo=gmail&logoColor=white): [pachperdev@gmail.com](mailto:pachperdev@gmail.com)
-- ![CV](https://img.shields.io/badge/CV-4285F4?style=for-the-badge&logo=googledrive&logoColor=white): [Mauricio Pacheco CV](./CV-Mauricio-Pacheco-ES.pdf)
-
----
-
-¡Gracias por visitar mi perfil! No dudes en contactarme si tienes alguna pregunta o proyecto en mente.
+- LinkedIn — [linkedin.com/in/pachperdev](https://linkedin.com/in/pachperdev)
+- Email — [pachperdev@gmail.com](mailto:pachperdev@gmail.com)
